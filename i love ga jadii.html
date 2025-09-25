@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>love confession</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>click the button to see my feelings for you</h1>
+        <button id="revealbutton">reveal</button>
+        <div id="heartcontainer" class="hidden">
+            <div class="heart"></div>
+            <p>i love u!</p>
+        </div>
+    </div>
+</body>
+<script>
+    document.getElementById('revealbutton').addEventListener('click', function() {
+        document.getElementById('heartcontainer').classList.remove('hidden');
+    });
+</script>
+</html>
